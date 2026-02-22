@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C /c/Projects/AIGC/Plugins/Killer3K init)",
+      "Bash(git -C /c/Projects/AIGC/Plugins/Killer3K remote add origin git@github.com:KickRooster/Killer3K.git)",
+      "Bash(git -C /c/Projects/AIGC/Plugins/Killer3K remote -v)",
+      "Bash(git -C /c/Projects/AIGC/Plugins/Killer3K checkout -b dev)",
+      "Bash(git -C /c/Projects/AIGC/Plugins/Killer3K branch)",
+      "Bash(git -C /c/Projects/AIGC/Plugins/Killer3K status)",
+      "Bash(git -C /c/Projects/AIGC/Plugins/Killer3K status --short)",
+      "Bash(git -C /c/Projects/AIGC/Plugins/Killer3K symbolic-ref HEAD)",
+      "Bash(git -C /c/Projects/AIGC/Plugins/Killer3K checkout -b main)",
+      "Bash(curl:*)",
+      "Bash(printf:*)",
+      "Bash(cmd.exe //c:*)",
+      "Bash(taskkill:*)",
+      "Bash(\"/c/UnrealEngine/Engine/Binaries/Win64/LiveCodingConsole.exe\" --help:*)",
+      "Bash(powershell.exe -Command:*)",
+      "Bash(powershell.exe -ExecutionPolicy Bypass -File \"C:\\\\Projects\\\\AIGC\\\\Plugins\\\\Killer3K\\\\Tools\\\\trigger_livecoding.ps1\")"
+    ]
+  }
+}
