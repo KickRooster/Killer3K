@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "killer3k-ue5": {
+      "command": "python",
+      "args": ["C:/Projects/AIGC/Plugins/Killer3K/MCP/ue5_mcp_server.py"]
+    }
+  }
+}
